@@ -1,2 +1,1 @@
-# GitPractise
-Git,Github演習課題
+# 演習課題
